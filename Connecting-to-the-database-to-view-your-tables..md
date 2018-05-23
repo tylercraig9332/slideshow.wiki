@@ -1,4 +1,4 @@
-# How to connect to the MariaDB and View tables
+# How to connect to MariaDB and View tables
 ## Step 1: Grab the container id for mariadb
 using ```docker ps```
 ## Step 2: Connect to the docker container
